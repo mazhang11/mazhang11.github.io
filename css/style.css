@@ -1,0 +1,82 @@
+/* --- 1. Global Reset & Typography --- */
+body {
+    background-color: #ffffff;
+    color: #000000;
+    
+    /* Monospace is the signature font of the brutalist/terminal vibe */
+    font-family: "Courier New", Courier, monospace; 
+    
+    margin: 0;
+    padding: 30px;
+    height: 100vh;
+    box-sizing: border-box;
+    
+    /* Using flexbox on the body allows us to space the nav and main content */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- 2. Top Navigation --- */
+.top-nav {
+    display: flex;
+    gap: 20px; /* Perfectly spaces out the links without using margins */
+}
+
+.top-nav a {
+    color: #000;
+    text-decoration: none; /* Removes the default blue underline */
+}
+
+.top-nav a:hover {
+    text-decoration: underline; /* Brings the underline back only on hover */
+}
+
+/* --- 3. Main Content Alignment --- */
+.content {
+    /* This pushes the main content down to the middle of the screen */
+    margin-top: 25vh; 
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    
+    /* Limits the width so it doesn't stretch across massive monitors */
+    max-width: 600px;
+    width: 100%;
+}
+
+/* --- 4. Typography Styling --- */
+h1 {
+    font-size: 1.2rem;
+    font-weight: normal; /* Removes the default bold for a flatter, text-file look */
+    margin-bottom: 2rem;
+}
+
+/* --- 5. The "Invisible" Search Input --- */
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.arrow {
+    margin-right: 15px;
+}
+
+input {
+    font-family: inherit; /* Forces the input to use the body's monospace font */
+    font-size: 1rem;
+    background: transparent;
+    
+    /* These two lines are the secret to the minimalist input field */
+    border: none;       /* Removes the standard box */
+    outline: none;      /* Removes the blue glow when you click inside it */
+    
+    width: 100%;
+    color: #000;
+}
+
+/* Dims the placeholder text so it doesn't compete with the title */
+input::placeholder {
+    color: #999;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Connections</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="../">home</a>
+    </nav>
+
+    <main class="game">
+        <h1>Create four groups of four</h1>
+
+        <div id="solved" class="solved"></div>
+        <div id="grid" class="grid" aria-label="Game board"></div>
+
+        <p id="toast" class="toast" role="status" aria-live="polite"></p>
+
+        <div class="mistakes">
+            mistakes remaining: <span id="dots" class="dots"></span>
+        </div>
+
+        <div class="controls">
+            <button id="shuffle" type="button">shuffle</button>
+            <button id="deselect" type="button">deselect all</button>
+            <button id="submit" type="button" class="primary">submit</button>
+        </div>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
