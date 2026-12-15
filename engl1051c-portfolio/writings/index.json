@@ -1,0 +1,290 @@
+{
+ "generated": "2026-12-15T07:47:14Z",
+ "writings": [
+  {
+   "path": "s1.md",
+   "title": "snippet",
+   "date": "2026-09-10",
+   "sortDate": "2026-09-10",
+   "themes": [],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "s2.md",
+   "title": "snippet",
+   "date": "2026-09-17",
+   "sortDate": "2026-09-17",
+   "themes": [],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "f1.md",
+   "title": "fragment 1: in memory of",
+   "date": "2026-09-21",
+   "sortDate": "2026-09-21",
+   "themes": [
+    "memory"
+   ],
+   "collections": [
+    "fragments"
+   ]
+  },
+  {
+   "path": "r1.md",
+   "title": "reflection on Seamus Heaney's essay",
+   "date": "2026-09-22",
+   "sortDate": "2026-09-22",
+   "themes": [
+    "hearth"
+   ],
+   "collections": [
+    "reflection"
+   ]
+  },
+  {
+   "path": "f2.md",
+   "title": "fragment 2: hearth language",
+   "date": "2026-09-28",
+   "sortDate": "2026-09-28",
+   "themes": [
+    "hearth"
+   ],
+   "collections": [
+    "fragments",
+    "passion"
+   ]
+  },
+  {
+   "path": "s3.md",
+   "title": "snippet",
+   "date": "2026-09-29",
+   "sortDate": "2026-09-29",
+   "themes": [
+    "silence"
+   ],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "s4.md",
+   "title": "snippet",
+   "date": "2026-10-02",
+   "sortDate": "2026-10-02",
+   "themes": [
+    "silence"
+   ],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "f3.md",
+   "title": "fragment 3: silence",
+   "date": "2026-10-05",
+   "sortDate": "2026-10-05",
+   "themes": [
+    "silence"
+   ],
+   "collections": [
+    "fragments"
+   ]
+  },
+  {
+   "path": "r2.md",
+   "title": "reflection on James Agee's Knoxville: Summer of 1915",
+   "date": "2026-10-06",
+   "sortDate": "2026-10-06",
+   "themes": [
+    "hearth"
+   ],
+   "collections": [
+    "reflection"
+   ]
+  },
+  {
+   "path": "s5.md",
+   "title": "Providence: Fall of 2026",
+   "date": "2026-10-14",
+   "sortDate": "2026-10-14",
+   "themes": [
+    "hearth"
+   ],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "e1_d1.md",
+   "title": "pursuit of peace draft 1",
+   "date": "2026-10-17",
+   "sortDate": "2026-10-17",
+   "themes": [
+    "memory",
+    "silence"
+   ],
+   "collections": [
+    "essays"
+   ]
+  },
+  {
+   "path": "e1_l1.md",
+   "title": "Megan Chan's Letter on Essay 1",
+   "date": "2026-10-19",
+   "sortDate": "2026-10-19",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "s6.md",
+   "title": "montrose",
+   "date": "2026-10-19",
+   "sortDate": "2026-10-19",
+   "themes": [
+    "silence"
+   ],
+   "collections": [
+    "snippets"
+   ]
+  },
+  {
+   "path": "on_gentle_ambition.md",
+   "title": "on gentle ambition",
+   "date": "2026-10-20",
+   "sortDate": "2026-10-20",
+   "themes": [
+    "passion"
+   ],
+   "collections": [
+    "miscellaneous"
+   ]
+  },
+  {
+   "path": "e1_l2.md",
+   "title": "Aimee Gutierrez Carmona's Letter on Essay 1",
+   "date": "2026-10-21",
+   "sortDate": "2026-10-21",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "e1_l3.md",
+   "title": "Margaret Li's Letter on Essay 1",
+   "date": "2026-10-23",
+   "sortDate": "2026-10-23",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "e1_d2.md",
+   "title": "pursuit of peace draft 2",
+   "date": "2026-10-30",
+   "sortDate": "2026-10-30",
+   "themes": [
+    "memory",
+    "silence",
+    "passion",
+    "classic style"
+   ],
+   "collections": [
+    "essays"
+   ]
+  },
+  {
+   "path": "e1_l4.md",
+   "title": "Lola Byrd's Letter on Essay 1",
+   "date": "2026-11-02",
+   "sortDate": "2026-11-02",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "misc_birding.md",
+   "title": "RISD nature lab birding essay",
+   "date": "2026-11-13",
+   "sortDate": "2026-11-13",
+   "themes": [
+    "classic style"
+   ],
+   "collections": [
+    "miscellaneous"
+   ]
+  },
+  {
+   "path": "e2_d1.md",
+   "title": "featherweight draft 1",
+   "date": "2026-11-14",
+   "sortDate": "2026-11-14",
+   "themes": [
+    "memory",
+    "silence"
+   ],
+   "collections": [
+    "essays"
+   ]
+  },
+  {
+   "path": "e2_l1.md",
+   "title": "Noma Vu's Letter on Essay 2",
+   "date": "2026-11-16",
+   "sortDate": "2026-11-16",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "e2_l2.md",
+   "title": "Andrew Liu's Letter on Essay 2",
+   "date": "2026-11-18",
+   "sortDate": "2026-11-18",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "e2_l3.md",
+   "title": "Harper Austin's Letter on Essay 2",
+   "date": "2026-11-23",
+   "sortDate": "2026-11-23",
+   "themes": [],
+   "collections": [
+    "letters"
+   ]
+  },
+  {
+   "path": "e2_d2.md",
+   "title": "featherweight draft 2",
+   "date": "2026-12-03",
+   "sortDate": "2026-12-03",
+   "themes": [
+    "memory",
+    "silence"
+   ],
+   "collections": [
+    "essays"
+   ]
+  },
+  {
+   "path": "final_letter.md",
+   "title": "a final letter on style and growth",
+   "date": "2026-12-15",
+   "sortDate": "2026-12-15",
+   "themes": [],
+   "collections": []
+  }
+ ]
+}

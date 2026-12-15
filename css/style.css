@@ -1,10 +1,17 @@
+/* Max's handwriting. Smoothed from jide-merged.otf, which is the untouched original. */
+@font-face {
+    font-family: "Jide";
+    src: url("../jide-refined.ttf") format("truetype");
+    font-display: block;
+}
+
 /* --- 1. Global Reset & Typography --- */
 body {
     background-color: #ffffff;
     color: #000000;
     
-    /* Monospace is the signature font of the brutalist/terminal vibe */
-    font-family: "Courier New", Courier, monospace; 
+    font-family: "Jide", cursive;
+    font-size: 1.6rem;
     
     margin: 0;
     padding: 30px;
@@ -47,7 +54,7 @@ body {
 
 /* --- 4. Typography Styling --- */
 h1 {
-    font-size: 1.2rem;
+    font-size: 2rem;
     font-weight: normal; /* Removes the default bold for a flatter, text-file look */
     margin-bottom: 2rem;
 }
@@ -64,8 +71,8 @@ h1 {
 }
 
 input {
-    font-family: inherit; /* Forces the input to use the body's monospace font */
-    font-size: 1rem;
+    font-family: inherit; /* Forces the input to use the body's handwriting font */
+    font-size: 1.6rem;
     background: transparent;
     
     /* These two lines are the secret to the minimalist input field */

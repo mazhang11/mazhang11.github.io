@@ -1,9 +1,18 @@
+/* Max's handwriting. Smoothed from jide-merged.otf, which is the untouched original. */
+@font-face {
+    font-family: "Jide";
+    src: url("../jide-refined.ttf") format("truetype");
+    font-display: block;
+}
+
 * { box-sizing: border-box; }
 
 body {
     background: #ffffff;
     color: #000000;
-    font-family: "Courier New", Courier, monospace;
+    font-family: "Jide", cursive;
+    font-size: 1.5rem;
+    line-height: 1.1;
     margin: 0;
     padding: 16px;
     min-height: 100vh;
@@ -25,7 +34,7 @@ body {
 }
 
 h1 {
-    font-size: 1rem;
+    font-size: 1.7rem;
     font-weight: normal;
     text-align: center;
     margin: 0 0 16px;
@@ -46,8 +55,8 @@ h1 {
     background: #efefe6;
     color: #000;
     font-family: inherit;
-    font-size: clamp(0.65rem, 2.8vw, 0.85rem);
-    font-weight: bold;
+    font-size: clamp(1rem, 4.4vw, 1.4rem);
+    line-height: 1;
     text-transform: uppercase;
     padding: 4px;
     display: flex;
@@ -94,12 +103,11 @@ h1 {
     animation: pop 0.3s ease;
 }
 .group .name {
-    font-weight: bold;
     text-transform: uppercase;
-    font-size: 0.9rem;
+    font-size: 1.5rem;
 }
 .group .members {
-    font-size: 0.8rem;
+    font-size: 1.2rem;
     margin-top: 4px;
     text-transform: uppercase;
 }
@@ -130,12 +138,12 @@ h1 {
     min-height: 1.4em;
     text-align: center;
     margin: 12px 0 4px;
-    font-size: 0.9rem;
+    font-size: 1.4rem;
 }
 
 .mistakes {
     text-align: center;
-    font-size: 0.85rem;
+    font-size: 1.35rem;
     margin-bottom: 16px;
 }
 .dots span {
@@ -157,7 +165,8 @@ h1 {
 
 button {
     font-family: inherit;
-    font-size: 0.9rem;
+    font-size: 1.4rem;
+    line-height: 1;
     background: #fff;
     color: #000;
     border: 1px solid #000;
